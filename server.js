@@ -1,5 +1,6 @@
 import express from 'express';
 import cors from 'cors';
+   app.use(cors());
 import { exec, spawn } from 'child_process';
 
 const app = express();
